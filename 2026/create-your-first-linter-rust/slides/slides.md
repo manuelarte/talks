@@ -47,7 +47,7 @@ hideInToc: true
 
 <div v-click class="bg-gray-100 dark:bg-gray-800 p-8 rounded-xl text-2xl shadow-lg mt-8">
   Automatically analyze source code for potential errors, 
-  <span v-mark.circle.red="2">stylistic issues</span>, and violations of coding conventions
+  stylistic issues, and <span v-mark.circle.red="2">violations of coding conventions</span>
 </div>
 
 ---
@@ -59,20 +59,21 @@ hideInToc: true
 
 # About Me
 
-```go [me.go] {2|all}
-var Me = Developer{
-	Name: "Manuel Doncel Martos",
-	Skills: [][]string {
-        {"☕Java", "Spring Boot"},
-        {"🦫Go", "🐍Python"},
-        {"Kubernetes", "Docker"},	
-    },
-    Interests: []string {
-        "Open Source",
-        "Domain Driven Design",
-        "⚽Football",
-    },
-}
+```rust [me.go] {2|all}
+let me = TechLead {
+    company: "🦁 ING".to_string(),
+    name: "Manuel Doncel Martos".to_string(),
+    skills: vec![
+        vec!["☕ Java", "Spring Boot"],
+        vec!["🦫 Go", "🐍 Python"],
+        vec!["Kubernetes", "Docker"],
+    ],
+    interests: vec![
+        "Open Source".to_string(),
+        "Domain Driven Design".to_string(),
+        "⚽ Football".to_string(),
+    ],
+};
 ```
 
 ---
