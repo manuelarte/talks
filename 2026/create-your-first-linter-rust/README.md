@@ -2,12 +2,15 @@
 
 Files for the talk "Create Your First Linter in Rust".
 
-## Tools
+## Slides
 
-- I am using [slidev][slidev] to create the slides.
+The slides can be found in [DevDay 2026 - Create Your First Linter In Rust](./DevDay2026%20-%20Create%20Your%20First%20Linter%20In%20Rust%20%(EN).pptx).
 
-To start the slides, inside the [./slides/](./slides/) folder, run:
+## AST Example
+
+There is a project in which you can run the AST and HIR in [astexample](./astexample):
 
 ```bash
-pnpm dev
+just ast
+just hir
 ```
