@@ -4,6 +4,11 @@ Repository with the talks I have given.
 
 ## 2026
 
+- 2026-12-03 [Create Your First Linter in Rust][./2026/create-your-first-linter-rust]
+
+Talk given at [DevDay](https://www.devday.be/) about how to implement a linter in Rust.
+The code can be found at [create-your-first-linter-rust](./2026/create-your-first-linter-rust).
+
 - 2026-06-23 [LoggingSucks (in Go)](https://talks-phi-eight.vercel.app/)
 
 Talk given at [Golang Amsterdam](https://www.meetup.com/golang-amsterdam/events/314857650/) about how to implement
