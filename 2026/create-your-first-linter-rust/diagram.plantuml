@@ -1,0 +1,36 @@
+@startuml
+skinparam defaultFontName xkcd
+skinparam defaultFontColor #E6EDF3
+skinparam backgroundColor transparent
+skinparam ArrowColor #9FB3C8
+skinparam activityStartColor #7EE787
+skinparam activityEndColor #FF7B72
+skinparam activityStopColor #FF7B72
+skinparam activityStopBorderColor #FFD1CC
+skinparam activity {
+  BackgroundColor #475569
+  BackgroundColor<<lint>> #9A4A5D
+  BorderColor #93A9C4
+  FontColor #F8FAFC
+  DiamondBackgroundColor #64748B
+  DiamondBorderColor #7DD3FC
+  DiamondFontColor #F8FAFC
+}
+start
+if (Impl block?) then (no)
+  stop
+endif
+if (Trait impl or macro-expanded?) then (yes)
+  stop
+endif
+
+while (More impl items?) is (yes)
+  if (Not macro-expanded and\nclassifiable function?) then (yes)
+    if (Out of order vs previous?) then (yes)
+      :Lint; <<lint>>
+    endif
+    :Remember current category;
+  endif
+endwhile (no)
+stop
+@enduml
