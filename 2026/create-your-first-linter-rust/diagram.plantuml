@@ -1,12 +1,18 @@
 @startuml
 skinparam defaultFontName xkcd
+skinparam defaultFontColor #E6EDF3
 skinparam backgroundColor transparent
+skinparam ArrowColor #9FB3C8
+skinparam activityStartColor #7EE787
+skinparam activityEndColor #FF7B72
 skinparam activity {
-  BackgroundColor #E8F1FA
-  BackgroundColor<<lint>> #FCE3E3
-  BorderColor #5B7FA3
-  DiamondBackgroundColor #FFF2CC
-  DiamondBorderColor #C79B26
+  BackgroundColor #475569
+  BackgroundColor<<lint>> #9A4A5D
+  BorderColor #93A9C4
+  FontColor #F8FAFC
+  DiamondBackgroundColor #64748B
+  DiamondBorderColor #7DD3FC
+  DiamondFontColor #F8FAFC
 }
 start
 if (Impl block?) then (no)
